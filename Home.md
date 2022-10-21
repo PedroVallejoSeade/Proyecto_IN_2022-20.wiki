@@ -5,7 +5,7 @@
 Elegimos el problema del contexto de salud mental, dar apoyo a la detección de intentos de suicidio a partir de información recolectada de Reddit a nivel de comunidades que sufren de depresión o han intentado suicidarse, pues nos parece un problema más relevante.
 
 ## Presentación
-[Link a la presentación de la primera etapa del proyecto 1] (https://github.com/UnfriendlyKoala/Proyecto_IN_2022-20/blob/main/Presentaci%C3%B3n%20-%20Etapa%201%20-%20Proyecto%20de%20Inteligencia%20de%20Negocios.pdf)
+[Link a la presentación de la primera etapa del proyecto 1](https://github.com/UnfriendlyKoala/Proyecto_IN_2022-20/blob/main/Presentaci%C3%B3n%20-%20Etapa%201%20-%20Proyecto%20de%20Inteligencia%20de%20Negocios.pdf)
 
 ## Video
 [Link al video de la primera etapa del proyecto 1](https://youtu.be/uVdYkJqLz2Y)
