@@ -4,6 +4,9 @@
 
 Elegimos el problema del contexto de salud mental, dar apoyo a la detección de intentos de suicidio a partir de información recolectada de Reddit a nivel de comunidades que sufren de depresión o han intentado suicidarse, pues nos parece un problema más relevante.
 
+## Video
+[Link al video de la primera etapa del proyecto](https://youtu.be/uVdYkJqLz2Y)
+
 ## Roles
 
 **María Valentina García**: Líder de datos y líder de analítica 
